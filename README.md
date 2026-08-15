@@ -1,7 +1,5 @@
 # Automation Test Store Project
 
-This is a training test automation project of the website [Automation Test Store](https://www.automationteststore.com/), a place to practice your automation skills.
-
 The technologies used are Python (version 3.10.6) with venv, Pytest and Selenium Webdriver.
 
 ## Project Structure
@@ -41,4 +39,4 @@ This will generate an HTML report with the test results in the current directory
 
 ## Author
 
-This project was created by **Daniel Rocha**. You can connect with me on [Linkedin](https://www.linkedin.com/in/danielrocha25/).
+This project was created by **Ajin G**. You can connect with me on [Linkedin](www.linkedin.com/in/ajin-g04).
