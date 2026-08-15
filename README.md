@@ -39,4 +39,4 @@ This will generate an HTML report with the test results in the current directory
 
 ## Author
 
-This project was created by **Ajin G**. You can connect with me on [Linkedin](www.linkedin.com/in/ajin-g04).
+This project was created by **Ajin G**. You can connect with me on [Linkedin](https://www.linkedin.com/in/ajin-g04/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BkdYMXey8SMuBUjc4u6SPFg%3D%3D).
